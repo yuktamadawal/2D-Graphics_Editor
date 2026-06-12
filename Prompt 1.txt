@@ -1,0 +1,77 @@
+Prompt 1:
+Create a mini project in C using graphics.h that works like a simple paint application.
+
+Response:
+A menu-driven paint application was suggested with options to draw Line, Rectangle, Circle, and Triangle. The project also includes Display, Delete, and Exit operations. Shapes are stored using a linked list so that multiple shapes can be managed dynamically.
+
+--------------------------------------------------
+
+Prompt 2:
+How can I store different shapes in a paint application?
+
+Response:
+Use a linked list structure. Each node stores the shape type and its coordinates. New shapes are added to the list when drawn, allowing easy display and deletion.
+
+--------------------------------------------------
+
+Prompt 3:
+How can I draw a line in graphics.h?
+
+Response:
+Use the line() function provided by graphics.h. Take the starting and ending coordinates from the user and call the function to draw the line on the graphics screen.
+
+--------------------------------------------------
+
+Prompt 4:
+How can I draw a rectangle in graphics.h?
+
+Response:
+Use the rectangle() function. Accept the top-left and bottom-right coordinates from the user and pass them to the function to display the rectangle.
+
+--------------------------------------------------
+
+Prompt 5:
+How can I draw a circle in graphics.h?
+
+Response:
+Use the circle() function. The user enters the center coordinates and radius. The function then draws the circle on the graphics window.
+
+--------------------------------------------------
+
+Prompt 6:
+How can I draw a triangle in graphics.h?
+
+Response:
+Accept three vertices from the user and draw three lines connecting the points to form a triangle.
+
+--------------------------------------------------
+
+Prompt 7:
+How can I display all shapes that have been drawn?
+
+Response:
+Traverse the linked list and redraw each stored shape according to its type and coordinates. This ensures all shapes are displayed whenever required.
+
+--------------------------------------------------
+
+Prompt 8:
+How can I delete a shape from the paint application?
+
+Response:
+Assign a unique ID to each shape. When the user enters an ID to delete, search the linked list, remove the corresponding node, and redraw the remaining shapes.
+
+--------------------------------------------------
+
+Prompt 9:
+How can I create a menu-driven interface for the paint application?
+
+Response:
+Use a do-while loop with a switch-case statement. Display options such as Draw Line, Draw Rectangle, Draw Circle, Draw Triangle, Display Shapes, Delete Shape, and Exit.
+
+--------------------------------------------------
+
+Prompt 10:
+How can I upload my mini project to GitHub?
+
+Response:
+Create a GitHub repository, initialize Git in the project folder, add the project files, commit the changes, and push them to the repository. Include source code files, documentation, and prompt.txt in the repository.
